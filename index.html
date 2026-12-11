@@ -5,16 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
 
   <meta name="theme-color" content="#1a0a2e" />
-  <meta name="description" content="R Y C L E S" />
+  <meta name="description" content="S E G M O R E" />
 
-  <meta property="og:title" content="R Y C L E S" />
-  <meta property="og:description" content="R Y C L E S" />
+  <meta property="og:title" content="S E G M O R E" />
+  <meta property="og:description" content="S E G M O R E" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://rycles.online/" />
 
   <meta name="twitter:card" content="summary_large_image" />
 
-  <title>RYCLES</title>
+  <title>SEGMORE</title>
 
   <link rel="icon" href="/favicon.png" type="image/png" />
   <link rel="icon" href="favicon.png" type="image/png" />
@@ -2050,7 +2050,7 @@
 
     <div class="experience-panel">
 
-      <div class="panel-title">RYCLES EXPERIENCE</div>
+      <div class="panel-title">SEGMORE EXPERIENCE</div>
 
       <div class="mode-grid">
 
@@ -2119,20 +2119,21 @@
 
       <img
         src="./profile.png"
-        alt="RYCLES profil fotoğrafı"
+        alt="SEGMORE profil fotoğrafı"
         class="profile-img"
         id="profileImg"
       />
 
     </div>
 
-    <h1 id="mainTitle" aria-label="RYCLES">
-      <span>R</span>
-      <span>Y</span>
-      <span>C</span>
-      <span>L</span>
-      <span>E</span>
+    <h1 id="mainTitle" aria-label="SEGMORE">
       <span>S</span>
+      <span>E</span>
+      <span>G</span>
+      <span>M</span>
+      <span>O</span>
+      <span>R</span>
+      <span>E</span>
     </h1>
 
     <div class="micro-status" id="microStatus">
@@ -2242,7 +2243,7 @@
 
           <div>
             <div class="arcade-title">
-              RYCLES ARCADE
+              SEGMORE ARCADE
             </div>
 
             <div class="arcade-subtitle">
@@ -2695,7 +2696,7 @@
   <!-- HUD -->
 
   <div class="experience-hud">
-    <span>RYCLES</span>
+    <span>SEGMORE</span>
     <span class="hud-line"></span>
     <span id="hudMode">NORMAL</span>
   </div>
@@ -2787,7 +2788,7 @@
 
       updateSoundIcon();
 
-      showToast("RYCLES deneyimine hoş geldin");
+      showToast("SEGMORE deneyimine hoş geldin");
 
     });
 
@@ -2907,50 +2908,10 @@
     }
 
     /* =========================================================
-       GLOBAL M KEY
-       OYUN INPUTLARINA DOKUNMA
+       GLOBAL M KEY (disabled)
+       SEGMORE yazarken M harfi sesi kapatıyordu.
+       İstenirse butondan ses aç/kapa kullanılabilir.
     ========================================================= */
-
-    document.addEventListener("keydown", (e) => {
-
-      const active = document.activeElement;
-
-      const isTyping =
-        active?.tagName === "INPUT" ||
-        active?.tagName === "TEXTAREA" ||
-        active?.isContentEditable;
-
-      const arcadeOpen =
-        document.getElementById("arcadeOverlay")
-          .classList.contains("open");
-
-      /*
-        Arcade açıksa oyunların klavye kontrollerine
-        müdahale etmiyoruz.
-      */
-      if (isTyping || arcadeOpen) {
-        return;
-      }
-
-      if (e.key.toLowerCase() === "m") {
-
-        e.preventDefault();
-
-        soundEnabled = !soundEnabled;
-
-        videoPrimary.muted = !soundEnabled;
-        videoSecondary.muted = !soundEnabled;
-
-        updateSoundIcon();
-
-        showToast(
-          soundEnabled
-            ? "Ses açıldı"
-            : "Ses kapatıldı"
-        );
-      }
-
-    });
 
     /* =========================================================
        DISCORD
@@ -3407,7 +3368,7 @@
     if(!hasVisited) {
 
       setTimeout(
-        () => showToast("RYCLES'e hoş geldin 👋"),
+        () => showToast("SEGMORE'e hoş geldin 👋"),
         1300
       );
 
@@ -3450,7 +3411,7 @@
 
       discover(
         "title",
-        "Klavyeden RYCLES yaz... 👀"
+        "Klavyeden SEGMORE yaz... 👀"
       );
     });
 
@@ -3490,13 +3451,13 @@
       secretInput +=
         e.key.toLowerCase();
 
-      if(secretInput.length > 6) {
+      if(secretInput.length > 7) {
         secretInput =
-          secretInput.slice(-6);
+          secretInput.slice(-7);
       }
 
       if(
-        secretInput === "rycles" &&
+        secretInput === "segmore" &&
         !secretVideoPlaying
       ) {
 
@@ -3808,7 +3769,7 @@
       "mouseenter",
       () => {
         microStatus.textContent =
-          "SIGNAL LOCKED // RYCLES";
+          "SIGNAL LOCKED // SEGMORE";
       }
     );
 
@@ -3831,7 +3792,7 @@
        TITLE
     ========================================================= */
 
-    const pageTitle = "RYCLES";
+    const pageTitle = "SEGMORE";
     let tIndex = 1;
     let tDir = 1;
     let titleAnimationId = 0;
